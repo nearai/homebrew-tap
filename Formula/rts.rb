@@ -3,8 +3,8 @@
 class Rts < Formula
   desc "Launcher for sandboxed opencode sessions on mvm microVMs"
   homepage "https://github.com/nearai/nearai-red-sandbox"
-  url "https://github.com/nearai/nearai-red-sandbox/releases/download/v0.1.12/rts-0.1.12-aarch64-apple-darwin.tar.gz"
-  sha256 "9500d1becd1e1fec41f83db44b1273f48f262cbccc868e1626e0b9e01c632e4f"
+  url "https://github.com/nearai/nearai-red-sandbox/releases/download/v0.1.13/rts-0.1.13-aarch64-apple-darwin.tar.gz"
+  sha256 "97ba4b7f2b56a8be47f396fec874eebf66b53e20797346b98fb670d5de6012e6"
   license "Apache-2.0"
 
   depends_on arch: :arm64
